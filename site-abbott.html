@@ -727,15 +727,16 @@
     <section class="tab-panel" id="tab-3">
       <h1 class="section-title">Demonstração</h1>
       <p class="section-sub">Vídeos da plataforma, orientados aos desafios da Abbott</p>
-      <div class="empty-state" id="tab3EmptyState">
+      <div class="empty-state" id="tab3EmptyState" style="display:none;">
         <i class="fa-regular fa-circle-play"></i>
         <h3>Aba liberada após a reunião de Demo</h3>
         <p>O closer vai incluir aqui vídeos curtos mostrando a solução aplicada aos desafios mapeados no Diagnóstico.</p>
       </div>
-      <div id="tab3Content" style="display:none;">
+      <div id="tab3Content">
         <div class="stat-grid" id="tab3ImpactoGrid">
-          <!-- Preenchido pela skill a partir de "impacto" (estrutura-abas.md, Aba 3). Ex:
-               <div class="stat-card"><div class="num">32%</div><div class="label">redução no tempo de ciclo de avaliação</div></div> -->
+          <div class="stat-card"><div class="num">115</div><div class="label">estagiários por ano no Brasil, entre BH, Rio e São Paulo</div></div>
+          <div class="stat-card"><div class="num">30%</div><div class="label">de efetivação em BH, decidida hoje sem histórico estruturado</div></div>
+          <div class="stat-card"><div class="num">3 anos</div><div class="label">testando soluções internas e manuais que não fecharam o ciclo</div></div>
         </div>
         <div style="overflow-x:auto;margin-bottom:40px;">
           <table class="rfp-table" id="tab3ComparativoTable">
@@ -743,8 +744,10 @@
               <tr><th>Situação atual</th><th>Módulo impulseup</th><th>Como fica</th></tr>
             </thead>
             <tbody>
-              <!-- Preenchido pela skill a partir de "comparativo" (máx. 4 linhas). Ex:
-                   <tr><td>Avaliação só em planilha</td><td class="feat-name">Ciclos de avaliação</td><td>Fluxo 100% digital com lembretes automáticos</td></tr> -->
+              <tr><td>O gestor não vê o que avaliou nem o que o estagiário respondeu na autoavaliação</td><td class="feat-name">Avaliação de Desempenho</td><td>Autoavaliação e avaliação do gestor nas competências do programa, com as duas respostas visíveis lado a lado</td></tr>
+              <tr><td>O feedback é dado como concluído "na confiança", sem comprovação</td><td class="feat-name">Avaliação de Desempenho · Devolutiva</td><td>Devolutiva como etapa obrigatória, com lembretes por e-mail e WhatsApp e painel de quem ainda não concluiu</td></tr>
+              <tr><td>Consolidação em Excel: exportar, limpar a planilha e enviar para cada gestor</td><td class="feat-name">Avaliação de Desempenho · Analytics e Nine Box</td><td>Comitê, RHs regionais e gestores consultam os resultados por região e divisão, com autonomia e sem planilha</td></tr>
+              <tr><td>Ações de desenvolvimento dos estagiários sem acompanhamento</td><td class="feat-name">Avaliação de Desempenho · PDI e reuniões one on one</td><td>PDI, feedbacks e reuniões registrados ao longo do ano, formando o histórico que sustenta a decisão de efetivação</td></tr>
             </tbody>
           </table>
         </div>
